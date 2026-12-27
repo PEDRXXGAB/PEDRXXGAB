@@ -8,15 +8,15 @@
 <br>
 
 <a href="https://www.linkedin.com/in/pedro-gabriel-pereira-da-silva-74204b426/">
-<img src="https://img.shields.io/badge/LinkedIn-0078D7?style=plastic&logo=linkedin&logoColor=white"/>
+<img height="26" src="https://img.shields.io/badge/LinkedIn-0078D7?style=plastic&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="mailto:pedrogabrielpereiradasilva@outlook.com.br">
-<img src="https://img.shields.io/badge/Outlook-0078D4?style=plastic&logo=microsoftoutlook&logoColor=white"/>
+<img height="26" src="https://img.shields.io/badge/Outlook-0078D4?style=plastic&logo=microsoftoutlook&logoColor=white"/>
 </a>
 
-<img src="https://img.shields.io/badge/Open_to_Work-249E65?style=plastic"/>
-<img src="https://img.shields.io/badge/Brazil-009739?style=plastic"/>
+<img height="26" src="https://img.shields.io/badge/Open_to_Work-249E65?style=plastic"/>
+<img height="26" src="https://img.shields.io/badge/Brazil-009739?style=plastic"/>
 
 <br><br>
 
@@ -95,12 +95,11 @@ I'm currently looking for internship opportunities in technology.
 <div align="center">
 
 <a href="https://github.com/PEDRXXGAB/yasmin-os"><img alt="Yasmin OS stars" src="https://img.shields.io/github/stars/PEDRXXGAB/yasmin-os?style=plastic&color=168EC4&label=Yasmin%20OS%20stars"/></a>
-
 <a href="https://github.com/PEDRXXGAB/yasmin-os/commits"><img alt="Yasmin OS last commit" src="https://img.shields.io/github/last-commit/PEDRXXGAB/yasmin-os?style=plastic&color=249E65&label=Last%20commit"/></a>
 
 <br><br>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=PEDRXXGAB&background=062A53&border=58C7FA&ring=80D8FF&fire=7CEBFF&currStreakLabel=80D8FF&sideLabels=FFFFFF&dates=9ECDE6&currStreakNum=FFFFFF&sideNums=FFFFFF"/>
+<img alt="GitHub streak statistics" width="75%" src="https://streak-stats.demolab.com?user=PEDRXXGAB&background=0B2942&border=388AC2&ring=80D8FF&fire=79E5B5&currStreakLabel=80D8FF&sideLabels=FFFFFF&dates=9ECDE6&currStreakNum=FFFFFF&sideNums=FFFFFF"/>
 
 <br><br>
 
