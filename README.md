@@ -74,7 +74,7 @@ I'm currently looking for internship opportunities in technology.
 <div align="center">
 
 <a href="https://github.com/PEDRXXGAB/yasmin-os">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=PEDRXXGAB&repo=yasmin-os&bg_color=0B2942&title_color=80D8FF&text_color=FFFFFF&icon_color=79E5B5&border_color=388AC2"/>
+<img alt="Explore Yasmin OS" src="https://img.shields.io/badge/Explore-Yasmin%20OS-168EC4?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br>
@@ -90,9 +90,9 @@ I'm currently looking for internship opportunities in technology.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=PEDRXXGAB&show_icons=true&bg_color=0B2942&title_color=80D8FF&text_color=FFFFFF&icon_color=79E5B5&border_color=388AC2"/>
+<a href="https://github.com/PEDRXXGAB/yasmin-os"><img alt="Yasmin OS stars" src="https://img.shields.io/github/stars/PEDRXXGAB/yasmin-os?style=flat-square&color=168EC4&label=Yasmin%20OS%20stars"/></a>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PEDRXXGAB&layout=compact&bg_color=0B2942&title_color=80D8FF&text_color=FFFFFF&border_color=388AC2"/>
+<a href="https://github.com/PEDRXXGAB/yasmin-os/commits"><img alt="Yasmin OS last commit" src="https://img.shields.io/github/last-commit/PEDRXXGAB/yasmin-os?style=flat-square&color=249E65&label=Last%20commit"/></a>
 
 <br><br>
 
