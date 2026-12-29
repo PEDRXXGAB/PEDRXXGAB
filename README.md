@@ -70,6 +70,13 @@ Currently open to **tech internship opportunities** and collaborative projects.
 
 ### 1. Yasmin OS
 
+<div align="center">
+  <a href="https://github.com/PEDRXXGAB/yasmin-os">
+    <img width="160" src="./yasmin-os-logo.jpg" alt="Yasmin OS Official Logo"/>
+  </a>
+  <br><br>
+</div>
+
 [![Yasmin OS — Minecraft Redstone & Obsidian Banner](./yasmin-os-mc.svg)](https://github.com/PEDRXXGAB/yasmin-os)
 
 🇧🇷 Projeto de sistema operacional brasileiro desenvolvido principalmente em **Rust**, com partes em **C**, **Python**, **Shell** e **Linker Script**, explorando desenvolvimento independente em baixo nível.
