@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 180" width="820" height="180" shape-rendering="crispEdges">
+  <!-- Fundo estilo obsidiana + redstone -->
+  <rect width="820" height="180" fill="#14101a"/>
+  <rect x="4" y="4" width="812" height="172" fill="#1d1626" stroke="#ff3b30" stroke-width="4"/>
+
+  <!-- Blocos decorativos esquerda -->
+  <rect x="24" y="28" width="44" height="44" fill="#d86c28"/>
+  <rect x="28" y="32" width="36" height="36" fill="#f08c40"/>
+  <rect x="48" y="54" width="38" height="38" fill="#4aedd9"/>
+  <rect x="52" y="58" width="30" height="30" fill="#7cf7e8"/>
+  <rect x="26" y="102" width="36" height="36" fill="#ff3b30"/>
+
+  <!-- Conteúdo -->
+  <text x="116" y="64" fill="#fcee4b" font-family="monospace" font-weight="900" font-size="40" letter-spacing="2">YASMIN OS</text>
+  <text x="116" y="96" fill="#4aedd9" font-family="monospace" font-weight="700" font-size="16">BRAZILIAN OPERATING SYSTEM • LOW-LEVEL</text>
+
+  <!-- Tags em blocos -->
+  <g font-family="monospace" font-weight="700" font-size="12" text-anchor="middle">
+    <rect x="116" y="114" width="76" height="28" fill="#d86c28"/>
+    <text x="154" y="132" fill="#000">RUST</text>
+
+    <rect x="200" y="114" width="52" height="28" fill="#4aedd9"/>
+    <text x="226" y="132" fill="#000">C</text>
+
+    <rect x="260" y="114" width="84" height="28" fill="#3776ab"/>
+    <text x="302" y="132" fill="#fff">PYTHON</text>
+
+    <rect x="352" y="114" width="128" height="28" fill="#5da632"/>
+    <text x="416" y="132" fill="#000">LINKER SCRIPT</text>
+  </g>
+
+  <!-- Indicador de status -->
+  <rect x="640" y="34" width="150" height="30" fill="#17dd62"/>
+  <text x="715" y="54" text-anchor="middle" fill="#000" font-family="monospace" font-weight="900" font-size="12">IN DEVELOPMENT</text>
+
+  <!-- Picareta pixel simples -->
+  <g transform="translate(700,82)">
+    <rect x="16" y="0" width="28" height="8" fill="#4aedd9"/>
+    <rect x="36" y="8" width="12" height="8" fill="#4aedd9"/>
+    <rect x="44" y="16" width="8" height="24" fill="#4aedd9"/>
+    <rect x="28" y="16" width="8" height="8" fill="#8b6446"/>
+    <rect x="20" y="24" width="8" height="8" fill="#8b6446"/>
+    <rect x="12" y="32" width="8" height="8" fill="#8b6446"/>
+    <rect x="4" y="40" width="8" height="8" fill="#8b6446"/>
+  </g>
+</svg>

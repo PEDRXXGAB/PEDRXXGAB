@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" shape-rendering="crispEdges">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3f87d9"/>
+      <stop offset="55%" stop-color="#6eb1ff"/>
+      <stop offset="100%" stop-color="#a8d8ff"/>
+    </linearGradient>
+    <pattern id="dirtTex" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#79553a"/>
+      <rect x="0" y="0" width="4" height="4" fill="#6b4a31"/>
+      <rect x="8" y="4" width="4" height="4" fill="#8b6446"/>
+      <rect x="4" y="10" width="4" height="4" fill="#61422c"/>
+      <rect x="12" y="12" width="4" height="4" fill="#8b6446"/>
+    </pattern>
+    <pattern id="stoneTex" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#6d6d6d"/>
+      <rect x="0" y="0" width="8" height="4" fill="#787878"/>
+      <rect x="8" y="8" width="8" height="4" fill="#5e5e5e"/>
+      <rect x="2" y="12" width="6" height="4" fill="#626262"/>
+    </pattern>
+  </defs>
+
+  <!-- Céu -->
+  <rect width="960" height="280" fill="url(#sky)"/>
+
+  <!-- Sol quadrado -->
+  <rect x="780" y="28" width="56" height="56" fill="#ffe866"/>
+  <rect x="788" y="36" width="40" height="40" fill="#fff6a8"/>
+
+  <!-- Nuvens quadradas animadas -->
+  <g fill="#ffffff" opacity="0.92">
+    <g>
+      <rect x="80" y="34" width="96" height="18"/>
+      <rect x="104" y="22" width="48" height="12"/>
+      <animateTransform attributeName="transform" type="translate" values="0,0;40,0;0,0" dur="18s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <rect x="460" y="46" width="120" height="18"/>
+      <rect x="492" y="34" width="56" height="12"/>
+      <animateTransform attributeName="transform" type="translate" values="0,0;-36,0;0,0" dur="22s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <rect x="270" y="20" width="76" height="14"/>
+      <animateTransform attributeName="transform" type="translate" values="0,0;28,0;0,0" dur="15s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <!-- Montanhas ao fundo -->
+  <rect x="0" y="156" width="140" height="40" fill="#5a94c9"/>
+  <rect x="40" y="140" width="80" height="16" fill="#5a94c9"/>
+  <rect x="640" y="148" width="180" height="48" fill="#5a94c9"/>
+  <rect x="680" y="132" width="100" height="16" fill="#5a94c9"/>
+
+  <!-- Árvore esquerda -->
+  <rect x="66" y="132" width="24" height="64" fill="#6b4423"/>
+  <rect x="30" y="84" width="96" height="48" fill="#3c7a26"/>
+  <rect x="42" y="68" width="72" height="16" fill="#4f9932"/>
+  <rect x="54" y="96" width="16" height="16" fill="#4f9932"/>
+  <rect x="90" y="108" width="16" height="16" fill="#2d5f1c"/>
+
+  <!-- Árvore direita -->
+  <rect x="850" y="128" width="24" height="68" fill="#6b4423"/>
+  <rect x="814" y="80" width="96" height="48" fill="#3c7a26"/>
+  <rect x="826" y="64" width="72" height="16" fill="#4f9932"/>
+  <rect x="840" y="92" width="18" height="14" fill="#4f9932"/>
+
+  <!-- Creeper discreto -->
+  <g transform="translate(730,132)">
+    <rect x="8" y="0" width="32" height="32" fill="#4caf50"/>
+    <rect x="14" y="8" width="7" height="7" fill="#1b3a1d"/>
+    <rect x="27" y="8" width="7" height="7" fill="#1b3a1d"/>
+    <rect x="20" y="15" width="8" height="9" fill="#1b3a1d"/>
+    <rect x="17" y="19" width="4" height="9" fill="#1b3a1d"/>
+    <rect x="27" y="19" width="4" height="9" fill="#1b3a1d"/>
+    <rect x="12" y="32" width="24" height="32" fill="#3d9941"/>
+    <rect x="8" y="54" width="10" height="10" fill="#2e7a31"/>
+    <rect x="30" y="54" width="10" height="10" fill="#2e7a31"/>
+  </g>
+
+  <!-- Camadas de blocos -->
+  <rect x="0" y="192" width="960" height="14" fill="#5da632"/>
+  <rect x="0" y="206" width="960" height="6" fill="#458222"/>
+  <rect x="0" y="212" width="960" height="28" fill="url(#dirtTex)"/>
+  <rect x="0" y="240" width="960" height="40" fill="url(#stoneTex)"/>
+
+  <!-- Minérios de diamante, ouro e redstone -->
+  <g>
+    <rect x="136" y="248" width="8" height="8" fill="#4aedd9"/>
+    <rect x="148" y="258" width="8" height="8" fill="#4aedd9"/>
+    <rect x="160" y="246" width="6" height="6" fill="#4aedd9"/>
+  </g>
+  <g>
+    <rect x="440" y="252" width="8" height="8" fill="#ff3b30"/>
+    <rect x="454" y="260" width="8" height="8" fill="#ff3b30"/>
+    <rect x="466" y="248" width="6" height="6" fill="#ff736b"/>
+  </g>
+  <g>
+    <rect x="760" y="250" width="8" height="8" fill="#fcee4b"/>
+    <rect x="774" y="258" width="8" height="8" fill="#fcee4b"/>
+    <rect x="786" y="246" width="6" height="6" fill="#fff89c"/>
+  </g>
+
+  <!-- Painel central estilo placa Minecraft -->
+  <rect x="180" y="48" width="520" height="114" fill="#181818" opacity="0.88"/>
+  <rect x="180" y="48" width="520" height="114" fill="none" stroke="#5da632" stroke-width="6"/>
+  <rect x="186" y="54" width="508" height="102" fill="none" stroke="#2d2d2d" stroke-width="3"/>
+
+  <text x="440" y="96" text-anchor="middle" fill="#fcee4b" font-family="monospace" font-weight="900" font-size="38" letter-spacing="2">PEDRO GABRIEL</text>
+  <text x="440" y="124" text-anchor="middle" fill="#4aedd9" font-family="monospace" font-weight="700" font-size="16">FULL-STACK • SYSADMIN • RUST • UFPR</text>
+  <text x="440" y="148" text-anchor="middle" fill="#a8e878" font-family="monospace" font-size="12">CURITIBA, PR • LEVEL 20 DEVELOPER</text>
+</svg>

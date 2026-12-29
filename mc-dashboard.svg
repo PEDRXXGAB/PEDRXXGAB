@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 210" width="920" height="210" shape-rendering="crispEdges">
+  <!-- Fundo painel de inventário Minecraft -->
+  <rect width="920" height="210" fill="#212121"/>
+  <rect x="4" y="4" width="912" height="202" fill="#2b2b2b" stroke="#555555" stroke-width="4"/>
+  <rect x="8" y="8" width="904" height="194" fill="none" stroke="#111111" stroke-width="3"/>
+
+  <!-- Cabeçalho -->
+  <text x="28" y="36" fill="#fcee4b" font-family="monospace" font-weight="700" font-size="16">INVENTORY • TECH STACK &amp; STATUS</text>
+  <text x="892" y="36" text-anchor="end" fill="#4aedd9" font-family="monospace" font-weight="700" font-size="13">UFPR • CIÊNCIA DA COMPUTAÇÃO</text>
+
+  <!-- Hotbar com 7 slots -->
+  <g font-family="monospace" font-weight="700" text-anchor="middle">
+    <!-- Slot 1 -->
+    <rect x="28" y="54" width="116" height="72" fill="#181818" stroke="#7a7a7a" stroke-width="3"/>
+    <rect x="34" y="60" width="104" height="10" fill="#d86c28"/>
+    <text x="86" y="96" fill="#ffffff" font-size="16">RUST</text>
+    <text x="86" y="114" fill="#aaaaaa" font-size="10">YASMIN OS</text>
+
+    <!-- Slot 2 -->
+    <rect x="152" y="54" width="116" height="72" fill="#181818" stroke="#7a7a7a" stroke-width="3"/>
+    <rect x="158" y="60" width="104" height="10" fill="#3776ab"/>
+    <text x="210" y="96" fill="#ffffff" font-size="16">PYTHON</text>
+    <text x="210" y="114" fill="#aaaaaa" font-size="10">OOP &amp; PIP</text>
+
+    <!-- Slot 3 -->
+    <rect x="276" y="54" width="116" height="72" fill="#181818" stroke="#7a7a7a" stroke-width="3"/>
+    <rect x="282" y="60" width="104" height="10" fill="#fcee4b"/>
+    <text x="334" y="96" fill="#ffffff" font-size="16">JS / TS</text>
+    <text x="334" y="114" fill="#aaaaaa" font-size="10">WEB &amp; UI</text>
+
+    <!-- Slot 4 -->
+    <rect x="400" y="54" width="116" height="72" fill="#181818" stroke="#7a7a7a" stroke-width="3"/>
+    <rect x="406" y="60" width="104" height="10" fill="#4aedd9"/>
+    <text x="458" y="96" fill="#ffffff" font-size="16">C / C++</text>
+    <text x="458" y="114" fill="#aaaaaa" font-size="10">LOW LEVEL</text>
+
+    <!-- Slot 5 -->
+    <rect x="524" y="54" width="116" height="72" fill="#181818" stroke="#7a7a7a" stroke-width="3"/>
+    <rect x="530" y="60" width="104" height="10" fill="#5da632"/>
+    <text x="582" y="96" fill="#ffffff" font-size="16">LINUX</text>
+    <text x="582" y="114" fill="#aaaaaa" font-size="10">ARCH / VPS</text>
+
+    <!-- Slot 6 -->
+    <rect x="648" y="54" width="116" height="72" fill="#181818" stroke="#7a7a7a" stroke-width="3"/>
+    <rect x="654" y="60" width="104" height="10" fill="#ff3b30"/>
+    <text x="706" y="96" fill="#ffffff" font-size="16">GIT</text>
+    <text x="706" y="114" fill="#aaaaaa" font-size="10">GITHUB CI</text>
+
+    <!-- Slot 7 -->
+    <rect x="772" y="54" width="120" height="72" fill="#181818" stroke="#4aedd9" stroke-width="3"/>
+    <rect x="778" y="60" width="108" height="10" fill="#17dd62"/>
+    <text x="832" y="96" fill="#4aedd9" font-size="15">CLOUD</text>
+    <text x="832" y="114" fill="#a8e878" font-size="10">AZURE / OCI</text>
+  </g>
+
+  <!-- Barra de Corações + Barra de XP -->
+  <text x="28" y="156" fill="#ff3b30" font-family="monospace" font-size="16">♥♥♥♥♥♥♥♥♥♥</text>
+  <text x="892" y="156" text-anchor="end" fill="#17dd62" font-family="monospace" font-weight="700" font-size="13">STATUS: OPEN TO INTERNSHIP</text>
+
+  <!-- XP Bar -->
+  <rect x="28" y="168" width="864" height="20" fill="#111111" stroke="#555555" stroke-width="2"/>
+  <rect x="32" y="172" width="668" height="12" fill="#5da632"/>
+  <rect x="32" y="172" width="668" height="4" fill="#80e846"/>
+  <text x="460" y="164" text-anchor="middle" fill="#80e846" font-family="monospace" font-weight="900" font-size="15">LVL 20</text>
+</svg>
